@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Order - Cake Delight</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<header>
+<div class="logo">
+  <img src="/logo.png" alt="Royal Crave Logo">
+  <div>
+    <h1>Royal Crave</h1>
+    <p>Luxury Cakes & Custom Orders</p>
+  </div>
+</div>
+<!-- ✅ Hamburger Icon -->
+  <i class="fa-solid fa-bars" id="menuToggle"></i>
+<nav id="navMenu">
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+
+    <li class="dropdown">
+      <a href="services.html">Services ▾</a>
+      <ul class="dropdown-menu">
+        <li><a href="services.html">All Services</a></li>
+        <li><a href="custom-cakes.html">Custom Cakes</a></li>
+        <li><a href="wedding-cakes.html">Wedding Cakes</a></li>
+        <li><a href="birthday-cakes.html">Birthday Cakes</a></li>
+      </ul>
+    </li>
+
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="offers.html">Offers</a></li>
+    <li><a href="order.html">Order</a></li>
+    <li><a href="shop.html">Shop</a></li>
+  </ul>
+</nav>
+</header>
+
+
+<section class="order-hero">
+  <h2>Place Your Order</h2>
+  <p>Fill out the form below and we'll get your cake delivered fresh 🎂✨</p>
+</section>
+
+<section class="order-form-section">
+  <form id="orderForm">
+    <label for="name">Full Name</label>
+    <input type="text" id="name" required>
+
+    <label for="email">Email</label>
+    <input type="email" id="email" required>
+
+    <label for="phone">Phone</label>
+    <input type="tel" id="phone" required>
+
+    <label for="cake">Cake Type</label>
+    <select id="cake" required>
+      <option value="">Select Cake</option>
+      <option>Chocolate Cake</option>
+      <option>Strawberry Cake</option>
+      <option>Vanilla Cake</option>
+      <option>Custom Cake</option>
+    </select>
+
+    <label for="quantity">Quantity</label>
+    <input type="number" id="quantity" min="1" required>
+
+    <label for="date">Delivery Date</label>
+    <input type="date" id="date" required>
+
+    <button type="submit">Submit Order</button>
+  </form>
+</section>
+
+<footer>
+  <div class="footer-container">
+    <div class="footer-brand">
+      <h2>Royal Crave</h2>
+      <p>Luxury Cakes & Custom Orders</p>
+    </div>
+
+    <div class="footer-links">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="order.html">Order</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="offers.html">Offers</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-contact">
+      <h3>Contact</h3>
+      <p>📞 +92 300 1234567</p>
+      <p>✉️ info@cakedelight.com</p>
+      <p>🏠 123 Sweet Street, Karachi, Pakistan</p>
+    </div>
+
+   <div class="footer-social">
+  <h3>Follow Us</h3>
+
+  <a href="#" class="social facebook">
+    <i class="fa-brands fa-facebook-f"></i>
+  </a>
+
+  <a href="#" class="social instagram">
+    <i class="fa-brands fa-instagram"></i>
+  </a>
+
+  <a href="#" class="social whatsapp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <a href="#" class="social twitter">
+    <i class="fa-brands fa-x-twitter"></i>
+  </a>
+</div>
+
+ <!-- footer-social close -->
+
+<div class="footer-bottom">
+  <p>© 2026 Royal Crave | All Rights Reserved</p>
+</div>
+
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
